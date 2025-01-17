@@ -1,1 +1,40 @@
-1
+<div style="text-align:center">
+  <img src="https://github.com/user-attachments/assets/f92370ae-196c-437a-8437-972641222206" width="400" alt="logo"/>
+</div>
+
+# AreaDeployer Informations
+## Table Of Content
+- [Description](#description)
+- [Technical Stack](#technical-stack)
+- [Key Features](#key-features)
+- [Setup Requirements](#setup-requirements)
+- [Contact](#contact)
+
+## Description  
+
+AreaDeployer is a complementary project designed to enhance the **Area** initiative—a web and mobile application for creating action-reaction workflows. This bonus project focuses on automating the deployment process by providing a complete CI/CD pipeline solution.  
+
+The primary goal of AreaDeployer is to enable seamless online deployment of the [AR3M application](https://github.com/mlargeot/Area) on an Azure Virtual Machine (VM). This pipeline supports HTTP deployment, with optional HTTPS support, ensuring flexibility for various hosting requirements.  
+
+Key features of AreaDeployer include:  
+- Automated configuration and setup of the deployment environment.  
+- Support for continuous integration and delivery workflows.  
+- Streamlined deployment of the AR3M application using Ansible.  
+
+Through this project, users gain practical experience in DevOps practices, including CI/CD pipeline creation, infrastructure automation, and deployment strategies for scalable applications.
+
+## Technical Stack  
+
+This project employs a combination of technologies to implement and manage the CI/CD pipeline effectively:  
+
+- **Ansible-Playbook**: Deploys the entire CI/CD pipeline into the Azure virtual machine, setting up the necessary infrastructure and configuration.  
+- **Python/Flask**: Runs a lightweight server inside the virtual machine, listening for incoming POST requests on the `/deploy` endpoint. When triggered, it executes `ansible-pull` locally to manage deployment tasks.  
+- **Ansible-Pull**: Operates within the virtual machine to clone the Ansible deployment configuration repository and execute it in a local context (`localhost`).  
+- **Azure**: Provides the virtual machine that hosts the application and supports the CI/CD processes, ensuring flexibility and reliability.  
+- **Nginx**: Acts as a reverse proxy within the virtual machine, managing traffic to the deployed application and serving requests efficiently.  
+- **Certbot**: Optionally integrates with Nginx to provide HTTPS support by automating the creation and renewal of SSL/TLS certificates.  
+
+
+Key Features: Fonctionnalités principales de l’application.
+Setup Requirements: Prérequis essentiels pour démarrer ou utiliser le projet.
+Contacts: Informations de contact en cas de questions ou de problèmes.
