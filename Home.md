@@ -29,4 +29,4 @@ For more developer-oriented documentation, refer to the following resources:
 - [Integration documentation](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend)
 ---
 
-Next page: [Build & Run](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Build-&-Run)
+Next page: [AreaDeployer Informations](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Informations)
