@@ -35,7 +35,7 @@ This project employs a combination of technologies to implement and manage the C
 
 These features combine to provide an automated, flexible, and secure deployment solution tailored to the AR3M application's requirements.
 
-## Setuo Requirements
+## Setup Requirements
 
 ## Contact
 <table>
