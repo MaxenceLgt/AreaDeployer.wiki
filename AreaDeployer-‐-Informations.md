@@ -36,6 +36,12 @@ This project employs a combination of technologies to implement and manage the C
 These features combine to provide an automated, flexible, and secure deployment solution tailored to the AR3M application's requirements.
 
 ## Setup Requirements
+This project is designed to automatically deploy the entire CI/CD pipeline, minimizing the setup requirements. The only prerequisites for installation are:  
+
+1. `Azure Virtual Machine`: A VM running **Debian 12 (Bookworm)**, where the deployment will take place.  
+2. `Ansible-Playbook`: Installed on the machine that will configure the VM and set up all necessary files for the CI/CD pipeline and the deployment of your application within the VM.  
+
+Additionally, the documentation provides comprehensive guidance on how to create and modify configuration files to tailor the deployment process to your specific application needs.
 
 ## Contact
 <table>
