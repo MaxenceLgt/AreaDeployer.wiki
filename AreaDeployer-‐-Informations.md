@@ -6,7 +6,6 @@
 ## Table Of Content
 - [Description](#description)
 - [Technical Stack](#technical-stack)
-- [Key Features](#key-features)
 - [Setup Requirements](#setup-requirements)
 - [Contact](#contact)
 
@@ -34,7 +33,21 @@ This project employs a combination of technologies to implement and manage the C
 - **Nginx**: Acts as a reverse proxy within the virtual machine, managing traffic to the deployed application and serving requests efficiently.  
 - **Certbot**: Optionally integrates with Nginx to provide HTTPS support by automating the creation and renewal of SSL/TLS certificates.  
 
+These features combine to provide an automated, flexible, and secure deployment solution tailored to the AR3M application's requirements.
 
-Key Features: Fonctionnalités principales de l’application.
-Setup Requirements: Prérequis essentiels pour démarrer ou utiliser le projet.
-Contacts: Informations de contact en cas de questions ou de problèmes.
+## Setuo Requirements
+
+## Contact
+<table>
+    <tbody>
+        <tr>
+            <td align="center">
+                <a href="https://github.com/MaxenceLgt">
+                    <img src="https://avatars.githubusercontent.com/u/114743051?v=4?s=100" width="100px;" alt="MaxenceLgt"/>
+                    <br />
+                    <sub><b>maxence.largeot@epitech.eu</b></sub>
+                </a>
+            </td>
+        </tr>
+    </tbody>
+</table>
