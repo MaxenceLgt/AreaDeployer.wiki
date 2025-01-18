@@ -22,10 +22,9 @@ Developed by:
     </tbody>
 </table>
 
-If you want to learn more about how to use the **AreaDeployer project**, check out the [usage documentation](https://github.com/MaxenceLgt/AreaDeployer/wiki).
+If you want to learn more about how to use the **AreaDeployer project**, check out the [usage documentation](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Build-&-Run).
 
 For more developer-oriented documentation, refer to the following resources:
-- [Project specifications documentation](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Technical-Stack)
 - [Integration documentation](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend)
 ---
 
