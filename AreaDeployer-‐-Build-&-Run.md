@@ -69,4 +69,4 @@ ansible-playbook -i ansible/production.yml ansible/playbook.yml --tags #tag (e.g
 ```
 ---
 Previous Page: [AreaDeployer Informations](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Informations)  
-Next Page: [AreaDeployer Integration](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Integration)
+Next Page: [AreaDeployer Project Integration](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Project-Integration)
