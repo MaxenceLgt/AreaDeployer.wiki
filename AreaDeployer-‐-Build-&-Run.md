@@ -20,7 +20,7 @@ To build and start the deployer, you will need an Azure virtual machine with the
 - **Operating System:** Debian 12 Bookworm  
 - **Network Access:** SSH, HTTPS, and HTTP
 
-For detailed documentation on prerequisites and instructions for building the virtual machine, refer to the [complete guide](https://github.com/MaxenceLgt/AreaDeployer/wiki).
+For detailed documentation on prerequisites and instructions for building the virtual machine, refer to the [complete guide](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Project-Integration).
 
 Additionally, you will need `ansible-playbook` to install the automatic deployment configuration. Ensure that `ansible-playbook` is installed on your machine before proceeding.
 
@@ -52,7 +52,7 @@ To deploy the entire CI/CD pipeline on your VM, you need to provide some mandato
 
 Depending on how your application works and how it needs to be started, you may need to create specific files to copy to the VM (e.g., environment files, Nginx configuration, etc.).  
 
-For more details, refer to the [Project Configuration Guide](https://github.com/MaxenceLgt/AreaDeployer/wiki).  
+For more details, refer to the [Project Configuration Guide](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Project-Integration).  
 
 ### Running the Ansible Playbook  
 
