@@ -68,6 +68,4 @@ If you need to deploy or redeploy a specific task, such as the Flask server, inc
 ansible-playbook -i ansible/production.yml ansible/playbook.yml --tags #tag (e.g., hooks)  
 ```
 ---
-
-Previous Page: [AreaDeployer Informations](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Informations)
-Next Page:
+Next Page: [AreaDeployer Informations](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Informations)
