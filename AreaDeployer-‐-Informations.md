@@ -59,4 +59,5 @@ Additionally, the documentation provides comprehensive guidance on how to create
 </table>
 
 ---
+Previous Page: [Home](https://github.com/MaxenceLgt/AreaDeployer/wiki/)
 Next Page: [Build & Run](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Build-&-Run)
