@@ -84,6 +84,28 @@ with:
 - **`owner / group`**: The user of your VM.
 
 ### Create Nginx Configuration
+After starting your application, it will be accessible locally on the VM but not available externally. To make it accessible, you need to configure a reverse proxy using Nginx. 
+
+In a `default.conf` file that you will create on `ansible/roles/nginx/files/` folder, you can write the following proxy configuration:
+
+```nginx
+server {
+    listen 80;
+    # server_name domain.com www.domain.com; (Uncomment and configure if you have a DNS linked to your VM for HTTPS)
+
+    location / {
+        proxy_pass http://127.0.0.1:8080/; # Replace 8080 with the port used by your application
+        proxy_set_header Host $host; # Forwarded host
+        proxy_set_header X-Real-IP $remote_addr; # Client's real IP
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; # Proxy forwarding chain
+        proxy_set_header X-Forwarded-Proto $scheme; # Protocol (HTTP or HTTPS)
+    }
+}
+```
+
+This reverse proxy configuration will forward requests from port `80` of your VM to the application running on port `8080`.
+
+You can also configure additional `location` blocks to forward traffic to other endpoints, such as a deployment webhook, API documentation, or any other service your application provides.
 
 ## Deployer Integration
 
