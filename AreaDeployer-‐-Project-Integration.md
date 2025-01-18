@@ -1,0 +1,75 @@
+<div style="text-align:center">
+  <img src="https://github.com/user-attachments/assets/f92370ae-196c-437a-8437-972641222206" width="400" alt="logo"/>
+</div>
+
+## Description
+
+The AreaDeployer project is highly flexible and can be adapted to any application, provided a few setup guidelines are followed. This documentation covers all the necessary steps to configure and deploy your application online seamlessly.
+
+## Table Of Content
+- [Create Compatible Azure VM](#create-compatible-azure-vm)
+- [CI Integration](#ci-integration)
+    - [CI Description](#ci-description)
+    - [Update Inventory](#update-inventory)
+    - [Upadate Flask Webhook](#update-flask-webhook)
+    - [Update App Requirements](#update-app-requirements)
+    - [Create Nginx Configuration](#create-nginx-configuration)
+- [Deployer Integration](#deployer-integration)
+- [HTTPS Support](#https-support)
+
+## Create Compatible Azure VM
+To deploy your application online, you first need to create an Azure Virtual Machine, as the deployment process is designed to work specifically with Azure.
+
+To do so, connect to your Azure account, go to the `Virtual Machine` section, and click on `Create` -> `Azure virtual machine`.
+
+On the first page, fill in the following fields:  
+- `Resource group`: Create one if you don't already have one, or select the group you want it to belong to.  
+- `Virtual machine name`: The name to assign to your virtual machine.  
+- `Region`: Choose the Azure region that best suits your application. Note that not all VM sizes are available in all regions.  
+- `Image`: Select **Debian 12 "Bookworm" - x64 Gen2**.  
+- `VM Architecture`: Select **x64**.  
+- `Username`: The username you will use to connect via SSH to your virtual machine.  
+- `SSH public key source`: Select **Use existing public key**.  
+- `SSH public key`: Provide your SSH public key.  
+- `Select inbound ports`: Tick **SSH (22)**, **HTTP (80)** and **HTTPS (443)** if you want to support it.  
+
+---
+
+**Note**  
+- All values not mentioned should remain as default.  
+
+---
+
+Once these values are filled, click on `Review + Create` and then `Create`.
+
+For Ansible deployment, you will need to store two pieces of information from your newly created virtual machine:  
+
+- **Username**: The username you specified when creating the machine.  
+- **Public IP**: The public IP address of the virtual machine. You can find it by clicking the `Go to resource` button or by accessing your virtual machine settings from the Azure home page.
+
+## CI Integration
+
+### CI Description
+
+This project is designed to fit the Area project's architecture, but you can adapt it to deploy your own application with some modifications. The deployment pipeline uses a Flask server to create a webhook that triggers deployments. If you'd prefer a different technology to manage webhooks, you'll need to update the `ansible/roles/webhooks` configuration to deploy your chosen webhook system on the VM.
+
+When the webhook is triggered, the Flask app executes an Ansible pull to deploy your application using the configurations defined in the `ansible/pull/` folder.
+
+### Update Inventory
+
+To deploy the entire CI/CD pipeline on your VM, you need to provide some mandatory information for Ansible in the ansible/production.yml file:
+
+- **ansible_host**: The public IP address of your VM.
+- **ansible_port**: The SSH connection port (default is 22).
+- **ansible_ssh_user**: The username created during the VM setup.
+- **ansible_ssh_private_key_file**: The path to your private SSH key file.
+
+### Update Flask Webhook
+
+### Update App Requirements
+
+### Create Nginx Configuration
+
+## Deployer Integration
+
+## HTTPS Support
