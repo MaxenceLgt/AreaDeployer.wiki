@@ -65,8 +65,23 @@ To deploy the entire CI/CD pipeline on your VM, you need to provide some mandato
 - **ansible_ssh_private_key_file**: The path to your private SSH key file.
 
 ### Update Flask Webhook
+Several Flask server files have been preconfigured to work with the user `ar3m`. If you wish to maintain the current setup, you only need to replace the `ar3m` user with the username of your virtual machine in the following files:
+
+- `ansible/roles/webhook/files/flask.service`
+- `ansible/roles/webhook/tasks/main.yml`
+
+Lastly, you will need to edit the `ansible/roles/webhook/files/server.py` file to define how notifications sent to your webhook are handled, depending on the service sending them.
 
 ### Update App Requirements
+
+Depending on what you use to run your web application, you may need configuration files such as `.env` files. The configuration in `ansible/roles/app-config/tasks/main.yml` is designed to allow you to copy these files into your VM without needing to push them to your Git repository, for example.
+
+Simply replace the following line:  
+`{ src: ../files/back.env, dest: /tmp/, owner: ar3m, group: ar3m, mode: '0644' }`  
+with:  
+- **`src`**: The file to be copied (located in the `files/` folder).  
+- **`dest`**: The destination path in the VM where the file will be copied.  
+- **`owner / group`**: The user of your VM.
 
 ### Create Nginx Configuration
 
