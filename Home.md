@@ -25,7 +25,7 @@ Developed by:
 If you want to learn more about how to use the **AreaDeployer project**, check out the [usage documentation](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Build-&-Run).
 
 For more developer-oriented documentation, refer to the following resources:
-- [Integration documentation](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend)
+- [Integration documentation](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Project-Integration)
 ---
 
 Next page: [AreaDeployer Informations](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Informations)
