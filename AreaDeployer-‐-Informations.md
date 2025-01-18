@@ -57,3 +57,6 @@ Additionally, the documentation provides comprehensive guidance on how to create
         </tr>
     </tbody>
 </table>
+
+---
+Next Page: [Build & Run](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Build-&-Run)
