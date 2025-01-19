@@ -109,4 +109,39 @@ You can also configure additional `location` blocks to forward traffic to other 
 
 ## Deployer Integration
 
+The application launch within the virtual machine is managed using the `ansible-pull` command, which performs a local configuration on the machine. Since the process of starting an application is highly dependent on its specific requirements and design, creating a one-size-fits-all solution isn't feasible. To tailor the deployment process to your needs, you will need to make the necessary adjustments in the `ansible/pull/roles/app/tasks/main.yml` file.
+
+---
+
+**Note**
+
+Your `ansible-pull` configuration must be accessible from a Git repository to be executed within your virtual machine. This is essential for the deployment process to function properly. For further details, refer to the [subprocess start](https://github.com/MaxenceLgt/AreaDeployer/blob/main/ansible/roles/webhooks/files/server.py) section in the Flask server implementation. 
+
+---
+
+The current implementation clones a Git repository and runs the production `docker-compose` setup located within the repository. Depending on your application's requirements, you may need to modify this process by referring to the [official Ansible documentation](https://docs.ansible.com/) to configure the installations and tasks needed for your application.
+
+This approach ensures flexibility while providing a solid foundation for deploying most types of applications.
+
 ## HTTPS Support
+
+Before enabling HTTPS for your website, ensure that the entire CI/CD pipeline has been deployed to your virtual machine using the following Ansible command:  
+```sh
+ansible-playbook -i ansible/production.yml ansible/playbook.yml
+```
+
+Additionally, you must have configured Nginx with the domain name associated with your virtual machine, as HTTPS setup will not work without it.
+
+#### Connect to Your Virtual Machine
+
+Once the prerequisites are met, connect to your virtual machine via SSH:  
+```sh
+ssh user@0.0.0.0
+```
+
+- `user`: The username of your virtual machine.  
+- `0.0.0.0`: The public IP address of your virtual machine.  
+
+#### Generate SSL Certificates
+
+After connecting, follow the [Certbot official documentation](https://certbot.eff.org/instructions?ws=nginx&os=snap) to generate an SSL certificate for your virtual machine. Certbot simplifies the process of obtaining and managing certificates for securing your application.
