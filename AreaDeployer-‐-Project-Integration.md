@@ -145,3 +145,7 @@ ssh user@0.0.0.0
 #### Generate SSL Certificates
 
 After connecting, follow the [Certbot official documentation](https://certbot.eff.org/instructions?ws=nginx&os=snap) to generate an SSL certificate for your virtual machine. Certbot simplifies the process of obtaining and managing certificates for securing your application.
+
+---
+
+Previous Page: [Build & Run](https://github.com/MaxenceLgt/AreaDeployer/wiki/AreaDeployer-%E2%80%90-Build-&-Run)
